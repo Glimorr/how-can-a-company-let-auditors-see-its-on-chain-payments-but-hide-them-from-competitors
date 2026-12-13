@@ -10,6 +10,6 @@ On December 9, 2026, two controlled account pairs provided two public controls a
 
 Alternatives: [ZKsync Prividium](https://docs.zksync.io/zk-stack/prividium/overview) (private execution), [Canton](https://www.canton.network/faq) (stakeholder-scoped visibility), [Zama](https://docs.zama.org/protocol/solidity-guides/smart-contract/acl) (encrypted values and access control). These documented designs were not benchmarked against one another.
 
-[Film A](https://www.youtube.com/watch?v=qrqCKYQ2duQ) · [Film B](https://www.youtube.com/watch?v=JZecjVNjz5Q)
+[Film A](https://www.youtube.com/watch?v=3FAafFyznLY) · [Film B](https://www.youtube.com/watch?v=I9tc88jfj74)
 
 Independent research by Glimor, not an official Rayls website.

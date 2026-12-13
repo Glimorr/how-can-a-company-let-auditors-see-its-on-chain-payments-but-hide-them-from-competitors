@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://glimorr.github.io/how-can-a-company-let-auditors-see-its-on-chain-payments-but-hide-them-from-competitors/sitemap.xml
